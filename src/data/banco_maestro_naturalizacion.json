@@ -1,0 +1,2740 @@
+﻿{
+    "metadata": {
+        "titulo": "Banco Maestro para la Prueba de Conocimiento Histórico y Cultural de El Salvador",
+        "fuentes": [
+            "Guía de Conocimiento Naturalización - Edición Anterior (SEP)",
+            "Guía de Conocimiento Naturalización - Actualizada Septiembre 2025"
+        ],
+        "resumen_comparativo": {
+            "total_preguntas_unicas": 150,
+            "compartidas_ambas_ediciones": 50,
+            "nuevas_en_septiembre_2025": 50,
+            "exclusivas_edicion_anterior": 50
+        },
+        "reglas_examen": {
+            "idioma": "Castellano",
+            "duracion_minutos": 60,
+            "nota_minima_aprobacion": 7.0,
+            "fase_1_entrevista_verbal": {
+                "total_preguntas": 5,
+                "preguntas_generales": 4,
+                "valor_pregunta_general": 0.25,
+                "pregunta_himno_nacional": 1,
+                "valor_himno_nacional": 3.0,
+                "puntaje_maximo": 4.0,
+                "puntaje_minimo_aprobacion": 3.5
+            },
+            "fase_2_cuestionario_escrito": {
+                "total_preguntas": 20,
+                "modalidad": "Opción múltiple aleatoria",
+                "valor_por_pregunta": 0.3,
+                "puntaje_maximo": 6.0
+            }
+        }
+    },
+    "preguntas": [
+        {
+            "id": "NAT-001",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 1,
+            "numero_anterior": 1,
+            "categoria": "Geografía",
+            "pregunta": "Geográficamente El Salvador se encuentra ubicado:",
+            "respuesta": "Entre Honduras y Guatemala.",
+            "elementos_respuesta": [
+                "Entre Honduras y Guatemala"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-002",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 2,
+            "numero_anterior": 3,
+            "categoria": "Geografía",
+            "pregunta": "Mencione tres balnearios de El Salvador:",
+            "respuesta": "Atecozol y Apuzunga; Galicia y Termos del Río; Los Chorros y Amapulapa.",
+            "elementos_respuesta": [
+                "Atecozol",
+                "Apuzunga",
+                "Galicia",
+                "Termos del Río",
+                "Los Chorros",
+                "Amapulapa"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-003",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 3,
+            "numero_anterior": 7,
+            "categoria": "Geografía",
+            "pregunta": "Mencione tres lagos de El Salvador:",
+            "respuesta": "Lago Coatepeque, Lago de Ilopango, Lago de Güija, Lago de Suchitlán.",
+            "elementos_respuesta": [
+                "Lago Coatepeque",
+                "Lago de Ilopango",
+                "Lago de Güija",
+                "Lago de Suchitlán"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-004",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 4,
+            "numero_anterior": 8,
+            "categoria": "Geografía",
+            "pregunta": "Mencione tres parques de San Salvador:",
+            "respuesta": "Parque Cuscatlán, Parque Libertad, Parque Bicentenario, Parque Centenario, Parque Barrios.",
+            "elementos_respuesta": [
+                "Parque Cuscatlán",
+                "Parque Libertad",
+                "Parque Bicentenario",
+                "Parque Centenario",
+                "Parque Barrios"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-005",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 5,
+            "numero_anterior": 11,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Municipios en los cuales aún vive población indígena en El Salvador:",
+            "respuesta": "Nahuizalco e Izalco.",
+            "elementos_respuesta": [
+                "Nahuizalco",
+                "Izalco"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-006",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 6,
+            "numero_anterior": 12,
+            "categoria": "Geografía",
+            "pregunta": "Tipo de clima en El Salvador:",
+            "respuesta": "Tropical.",
+            "elementos_respuesta": [
+                "Tropical"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-007",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 7,
+            "numero_anterior": 13,
+            "categoria": "Política y Constitución",
+            "pregunta": "¿A los cuántos años se alcanza la mayoría de edad en El Salvador?",
+            "respuesta": "18 años.",
+            "elementos_respuesta": [
+                "18 años"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-008",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 8,
+            "numero_anterior": 14,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "¿Cómo se le llama a El Salvador por sus constantes movimientos sísmicos?",
+            "respuesta": "El valle de las hamacas.",
+            "elementos_respuesta": [
+                "El valle de las hamacas"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-009",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 9,
+            "numero_anterior": 16,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Salvadoreño que ha sido campeón mundial de Boxeo:",
+            "respuesta": "Carlos \"El Famoso\" Hernández.",
+            "elementos_respuesta": [
+                "Carlos \"El Famoso\" Hernández"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-010",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 10,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cuál es el Gobierno que ha dado realce al Turismo en El Salvador?",
+            "respuesta": "El gobierno de Nayib Bukele.",
+            "elementos_respuesta": [
+                "El gobierno de Nayib Bukele"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-011",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 11,
+            "numero_anterior": 18,
+            "categoria": "Geografía",
+            "pregunta": "Mencione tres volcanes de El Salvador:",
+            "respuesta": "Chinchontepec, El Boquerón, Ilamatepec.",
+            "elementos_respuesta": [
+                "Chinchontepec",
+                "El Boquerón",
+                "Ilamatepec"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-012",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 12,
+            "numero_anterior": 19,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "Ave nacional de El Salvador:",
+            "respuesta": "Torogoz.",
+            "elementos_respuesta": [
+                "Torogoz"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-013",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 13,
+            "numero_anterior": 20,
+            "categoria": "Geografía",
+            "pregunta": "Océano que baña las tierras salvadoreñas:",
+            "respuesta": "Océano Pacífico.",
+            "elementos_respuesta": [
+                "Océano Pacífico"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-014",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 14,
+            "numero_anterior": 23,
+            "categoria": "Geografía",
+            "pregunta": "¿Cuántos Departamentos hay en El Salvador? (División política departamental)",
+            "respuesta": "14 departamentos.",
+            "elementos_respuesta": [
+                "14 departamentos"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-015",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 15,
+            "numero_anterior": 24,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "Flor nacional de El Salvador:",
+            "respuesta": "Flor de izote.",
+            "elementos_respuesta": [
+                "Flor de izote"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-016",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 16,
+            "numero_anterior": 25,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Nombre y sobrenombre del futbolista con mayor historia y trayectoria deportiva en El Salvador:",
+            "respuesta": "Jorge González Barillas, \"El Mágico González\".",
+            "elementos_respuesta": [
+                "Jorge González Barillas, \"El Mágico González\""
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-017",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 17,
+            "numero_anterior": 26,
+            "categoria": "Geografía",
+            "pregunta": "Mencione tres carreteras más importantes de El Salvador:",
+            "respuesta": "Carretera de Oro, Carretera Longitudinal del Norte, Carretera Panamericana.",
+            "elementos_respuesta": [
+                "Carretera de Oro",
+                "Carretera Longitudinal del Norte",
+                "Carretera Panamericana"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-018",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 18,
+            "numero_anterior": 32,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "¿Qué es el Paso del Hombre?",
+            "respuesta": "Es la última prueba de natación de 21 km, para ser asignado como salvavidas en las diferentes playas de mayor afluencia del país.",
+            "elementos_respuesta": [
+                "Última prueba de natación de 21 km para ser asignado como salvavidas en las playas de mayor afluencia"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-019",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 19,
+            "numero_anterior": 33,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "¿Qué es zafra en El Salvador?",
+            "respuesta": "Es el periodo en el que se cosechan los campos de caña de azúcar para que pueda ser procesada en los ingenios.",
+            "elementos_respuesta": [
+                "Periodo en el que se cosechan los campos de caña de azúcar para procesarla en los ingenios"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-020",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 20,
+            "numero_anterior": 34,
+            "categoria": "Política y Constitución",
+            "pregunta": "¿Cuál es el idioma oficial de El Salvador?",
+            "respuesta": "Castellano.",
+            "elementos_respuesta": [
+                "Castellano"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-021",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 21,
+            "numero_anterior": 35,
+            "categoria": "Política y Constitución",
+            "pregunta": "¿Quién es el Comandante General de la Fuerza Armada de El Salvador?",
+            "respuesta": "El presidente de la República.",
+            "elementos_respuesta": [
+                "El presidente de la República"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-022",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 22,
+            "numero_anterior": 36,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "¿Compositor del Himno Nacional de El Salvador?",
+            "respuesta": "Juan Aberle.",
+            "elementos_respuesta": [
+                "Juan Aberle"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-023",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 23,
+            "numero_anterior": 39,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "Árboles nacionales en El Salvador:",
+            "respuesta": "Bálsamo y Maquilishuat.",
+            "elementos_respuesta": [
+                "Bálsamo",
+                "Maquilishuat"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-024",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 24,
+            "numero_anterior": 40,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "Himno Nacional de El Salvador (Coro y Primera Estrofa):",
+            "respuesta": "CORO: Saludemos la patria orgullosos / De hijos suyos podernos llamar; / Y juremos la vida animosos, / Sin descanso a su bien consagrar.nnPRIMERA ESTROFA: De la paz en la dicha suprema, / Siempre noble soñó El Salvador; / Fue obtenerla su eterno problema, / Conservarla es su gloria mayor. / Y con fe inquebrantable el camino / Del progreso se afana en seguir / Por llenar su grandioso destino, / Conquistarse un feliz porvenir. / Le protege una férrea barrera / Contra el choque de ruin deslealtad, / Desde el día que en su alta bandera / Con su sangre escribió: ¡LIBERTAD!",
+            "elementos_respuesta": [
+                "Coro: Saludemos la patria orgullosos de hijos suyos podernos llamar; y juremos la vida animosos, sin descanso a su bien consagrar.",
+                "Primera Estrofa: De la paz en la dicha suprema, siempre noble soñó El Salvador; fue obtenerla su eterno problema, conservarla es su gloria mayor. Y con fe inquebrantable el camino del progreso se afana en seguir por llenar su grandioso destino, conquistarse un feliz porvenir. Le protege una férrea barrera contra el choque de ruin deslealtad, desde el día que en su alta bandera con su sangre escribió: ¡LIBERTAD!"
+            ],
+            "es_himno": true,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-025",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 25,
+            "numero_anterior": 41,
+            "categoria": "Historia",
+            "pregunta": "Mencione tres próceres de la Independencia de El Salvador:",
+            "respuesta": "José Matías Delgado, José Simeón Cañas, Manuel José de Arce y Fagoaga, Pedro Pablo Castillo, Vicente Aguilar.",
+            "elementos_respuesta": [
+                "José Matías Delgado",
+                "José Simeón Cañas",
+                "Manuel José de Arce y Fagoaga",
+                "Pedro Pablo Castillo",
+                "Vicente Aguilar"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-026",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 26,
+            "numero_anterior": 42,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "Actual presidente Constitucional de la República de El Salvador:",
+            "respuesta": "Nayib Armando Bukele Ortez.",
+            "elementos_respuesta": [
+                "Nayib Armando Bukele Ortez"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-027",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 27,
+            "numero_anterior": 50,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Mencione tres canciones folklóricas de El Salvador:",
+            "respuesta": "El Carbonero, Adentro Cojutepeque, El Torito Pinto, Las Cortadoras, El Sombrero Azul.",
+            "elementos_respuesta": [
+                "El Carbonero",
+                "Adentro Cojutepeque",
+                "El Torito Pinto",
+                "Las Cortadoras",
+                "El Sombrero Azul"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-028",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 28,
+            "numero_anterior": 51,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Gentilicio de la persona nacional de El Salvador:",
+            "respuesta": "Salvadoreño.",
+            "elementos_respuesta": [
+                "Salvadoreño"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-029",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 29,
+            "numero_anterior": 52,
+            "categoria": "Política y Constitución",
+            "pregunta": "Sistema de Gobierno de El Salvador:",
+            "respuesta": "Republicano, democrático y representativo.",
+            "elementos_respuesta": [
+                "Republicano, democrático y representativo"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-030",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 30,
+            "numero_anterior": 53,
+            "categoria": "Política y Constitución",
+            "pregunta": "Poderes u órganos del Estado Salvadoreño:",
+            "respuesta": "Órgano Legislativo, Órgano Ejecutivo, Órgano Judicial.",
+            "elementos_respuesta": [
+                "Órgano Legislativo",
+                "Órgano Ejecutivo",
+                "Órgano Judicial"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-031",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 31,
+            "numero_anterior": 54,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "Símbolos patrios de El Salvador:",
+            "respuesta": "El Escudo Nacional, La Bandera Nacional, El Himno Nacional, La Oración a la Bandera, El Ave Nacional (torogoz), La Flor Nacional (flor de izote), Los Árboles Nacionales (bálsamo y maquilishuat).",
+            "elementos_respuesta": [
+                "El Escudo Nacional",
+                "La Bandera Nacional",
+                "El Himno Nacional",
+                "La Oración a la Bandera",
+                "El Ave Nacional (torogoz)",
+                "La Flor Nacional (flor de izote)",
+                "Los Árboles Nacionales (bálsamo y maquilishuat)"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-032",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 32,
+            "numero_anterior": 55,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cuál es el nombre de la actual primera dama de la República de El Salvador?",
+            "respuesta": "Gabriela Rodríguez de Bukele.",
+            "elementos_respuesta": [
+                "Gabriela Rodríguez de Bukele"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-033",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 33,
+            "numero_anterior": 63,
+            "categoria": "Geografía",
+            "pregunta": "¿Nombre de los Aeropuertos de El Salvador?",
+            "respuesta": "Aeropuerto Internacional de Ilopango y Aeropuerto Internacional Monseñor Óscar Arnulfo Romero y Galdámez.",
+            "elementos_respuesta": [
+                "Aeropuerto Internacional de Ilopango",
+                "Aeropuerto Internacional Monseñor Óscar Arnulfo Romero y Galdámez"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-034",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 34,
+            "numero_anterior": 65,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Mencione tres lugares que hayan sido declarados Patrimonio Cultural de El Salvador:",
+            "respuesta": "Museo Nacional de Antropología Dr. David J. Guzmán, Palacio Nacional, Sala de Exposiciones Salarrué, Farolitos de Ataco, Centro Histórico de la Ciudad de San Salvador.",
+            "elementos_respuesta": [
+                "Museo Nacional de Antropología Dr. David J. Guzmán",
+                "Palacio Nacional",
+                "Sala de Exposiciones Salarrué",
+                "Farolitos de Ataco",
+                "Centro Histórico de la Ciudad de San Salvador"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-035",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 35,
+            "numero_anterior": 66,
+            "categoria": "Historia",
+            "pregunta": "Mencione tres sitios Históricos de El Salvador:",
+            "respuesta": "Teatro Nacional, Cementerio Los Ilustres, Ruinas de San Andrés, Museo del Ferrocarril, Teatro Presidente.",
+            "elementos_respuesta": [
+                "Teatro Nacional",
+                "Cementerio Los Ilustres",
+                "Ruinas de San Andrés",
+                "Museo del Ferrocarril",
+                "Teatro Presidente"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-036",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 36,
+            "numero_anterior": 67,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Patrimonio Cultural de la Humanidad de El Salvador:",
+            "respuesta": "Sitio Arqueológico Joya de Cerén.",
+            "elementos_respuesta": [
+                "Sitio Arqueológico Joya de Cerén"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-037",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 37,
+            "numero_anterior": 73,
+            "categoria": "Historia",
+            "pregunta": "Fecha de Independencia de El Salvador:",
+            "respuesta": "15 de septiembre de 1821.",
+            "elementos_respuesta": [
+                "15 de septiembre de 1821"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-038",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 38,
+            "numero_anterior": null,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "¿Qué significan los volcanes en el escudo nacional?",
+            "respuesta": "Representan la unión de las cinco naciones centroamericanas que surgieron de la independencia y la naturaleza volcánica del país.",
+            "elementos_respuesta": [
+                "Unión de las cinco naciones centroamericanas que surgieron de la independencia y la naturaleza volcánica del país"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-039",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 39,
+            "numero_anterior": 82,
+            "categoria": "Historia",
+            "pregunta": "¿Quién fundó San Salvador?",
+            "respuesta": "Gonzalo de Alvarado.",
+            "elementos_respuesta": [
+                "Gonzalo de Alvarado"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-040",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 40,
+            "numero_anterior": 83,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "¿Quién escribió la letra del Himno Nacional?",
+            "respuesta": "Juan José Cañas.",
+            "elementos_respuesta": [
+                "Juan José Cañas"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-041",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 41,
+            "numero_anterior": 84,
+            "categoria": "Historia",
+            "pregunta": "¿Cuál es el año en el que El Salvador se constituyó como Estado independiente?",
+            "respuesta": "1841.",
+            "elementos_respuesta": [
+                "1841"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-042",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 42,
+            "numero_anterior": 85,
+            "categoria": "Geografía",
+            "pregunta": "¿Cuánto es la extensión superficial de El Salvador?",
+            "respuesta": "21,041 kilómetros cuadrados.",
+            "elementos_respuesta": [
+                "21,041 kilómetros cuadrados"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-043",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 43,
+            "numero_anterior": 86,
+            "categoria": "Geografía",
+            "pregunta": "¿Cuál es la capital de El Salvador?",
+            "respuesta": "San Salvador.",
+            "elementos_respuesta": [
+                "San Salvador"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-044",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 44,
+            "numero_anterior": 91,
+            "categoria": "Historia",
+            "pregunta": "Fecha conmemorativa del primer grito de independencia:",
+            "respuesta": "05 de noviembre de 1811.",
+            "elementos_respuesta": [
+                "05 de noviembre de 1811"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-045",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 45,
+            "numero_anterior": 92,
+            "categoria": "Política y Constitución",
+            "pregunta": "Tipo de religión en El Salvador:",
+            "respuesta": "La Constitución de El Salvador garantiza el libre ejercicio de todas las religiones.",
+            "elementos_respuesta": [
+                "El Salvador garantiza el libre ejercicio de todas las religiones"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-046",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 46,
+            "numero_anterior": 93,
+            "categoria": "Historia",
+            "pregunta": "Fue la primera candidatura presidencial de una mujer en El Salvador e Hispanoamérica:",
+            "respuesta": "Prudencia Ayala.",
+            "elementos_respuesta": [
+                "Prudencia Ayala"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-047",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 47,
+            "numero_anterior": 94,
+            "categoria": "Historia",
+            "pregunta": "Es considerado el padre de la Patria:",
+            "respuesta": "José Matías Delgado.",
+            "elementos_respuesta": [
+                "José Matías Delgado"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-048",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 48,
+            "numero_anterior": 95,
+            "categoria": "Historia",
+            "pregunta": "Es considerada la capital más antigua de la Centroamérica histórica:",
+            "respuesta": "San Salvador.",
+            "elementos_respuesta": [
+                "San Salvador"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-049",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 49,
+            "numero_anterior": 96,
+            "categoria": "Geografía",
+            "pregunta": "Lago que se caracteriza por tener un agua de color azul intenso, la cual puede llegar a volverse de color turquesa:",
+            "respuesta": "Lago Coatepeque.",
+            "elementos_respuesta": [
+                "Lago Coatepeque"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-050",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 50,
+            "numero_anterior": 98,
+            "categoria": "Geografía",
+            "pregunta": "Es una de las playas conocidas para practicar el surf:",
+            "respuesta": "Playa El Tunco.",
+            "elementos_respuesta": [
+                "Playa El Tunco"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-051",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 51,
+            "numero_anterior": 99,
+            "categoria": "Geografía",
+            "pregunta": "¿Cuántos ríos hay en El Salvador?",
+            "respuesta": "360 ríos.",
+            "elementos_respuesta": [
+                "360 ríos"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-052",
+            "estado_edicion": "Ambas ediciones",
+            "ediciones": [
+                "Anterior",
+                "Septiembre 2025"
+            ],
+            "numero_2025": 52,
+            "numero_anterior": 100,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "¿Qué representa el triángulo equilátero en el Escudo de El Salvador?",
+            "respuesta": "Representa a los tres poderes del Estado: Legislativo, Ejecutivo y Judicial.",
+            "elementos_respuesta": [
+                "Representa a los tres poderes del Estado: Legislativo, Ejecutivo y Judicial"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-053",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 53,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cuándo comenzó el segundo mandato presidencial de Nayib Bukele?",
+            "respuesta": "1 de junio de 2024.",
+            "elementos_respuesta": [
+                "1 de junio de 2024"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-054",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 54,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cómo se llama la cárcel de máxima seguridad construida recientemente en El Salvador?",
+            "respuesta": "CECOT (Centro de Confinamiento del Terrorismo).",
+            "elementos_respuesta": [
+                "CECOT (Centro de Confinamiento del Terrorismo)"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-055",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 55,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cómo se llama la medida que está vigente desde marzo de 2022 para reforzar la seguridad en El Salvador?",
+            "respuesta": "El Régimen de Excepción.",
+            "elementos_respuesta": [
+                "El Régimen de Excepción"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-056",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 56,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cuál es el objetivo principal de los Centros de Atención a la Primera Infancia en El Salvador?",
+            "respuesta": "Cuidado integral a niños de 0 a 7 años.",
+            "elementos_respuesta": [
+                "Cuidado integral a niños de 0 a 7 años"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-057",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 57,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cómo se llama el partido político fundado por Nayib Bukele?",
+            "respuesta": "Nuevas Ideas.",
+            "elementos_respuesta": [
+                "Nuevas Ideas"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-058",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 58,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué logro internacional obtuvo El Salvador en seguridad según rankings recientes?",
+            "respuesta": "País más seguro de Centroamérica.",
+            "elementos_respuesta": [
+                "País más seguro de Centroamérica"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-059",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 59,
+            "numero_anterior": null,
+            "categoria": "Política y Constitución",
+            "pregunta": "¿Qué ley se aprobó para proteger los empleos durante la emergencia sanitaria de COVID-19?",
+            "respuesta": "Ley de Protección del Empleo.",
+            "elementos_respuesta": [
+                "Ley de Protección del Empleo"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-060",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 60,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué complejo deportivo fue recientemente renovado para eventos internacionales?",
+            "respuesta": "Estadio Nacional Jorge \"Mágico\" González.",
+            "elementos_respuesta": [
+                "Estadio Nacional Jorge \"Mágico\" González"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-061",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 61,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué programa de vivienda beneficia a familias en pobreza o riesgo?",
+            "respuesta": "Programa de Vivienda Digna.",
+            "elementos_respuesta": [
+                "Programa de Vivienda Digna"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-062",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 62,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué estrategia gubernamental moderniza y renueva los centros escolares?",
+            "respuesta": "Mi Nueva Escuela.",
+            "elementos_respuesta": [
+                "Mi Nueva Escuela"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-063",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 63,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cuál es el nombre del plan integral que articula políticas de seguridad, desarrollo territorial y bienestar social?",
+            "respuesta": "Plan Control Territorial.",
+            "elementos_respuesta": [
+                "Plan Control Territorial"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-064",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 64,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué inversión estratégica ha sido realizada por el gobierno en el ámbito del turismo costero y el surf?",
+            "respuesta": "Surf City.",
+            "elementos_respuesta": [
+                "Surf City"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-065",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 65,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué mercado municipal fue reconstruido como parte del plan de modernización urbana, tras haber sido afectado por incendios y deterioro?",
+            "respuesta": "Mercado San Miguelito (en San Salvador).",
+            "elementos_respuesta": [
+                "Mercado San Miguelito (en San Salvador)"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-066",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 66,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cómo se llama el centro hospitalario especializado que fue inaugurado durante la pandemia de COVID-19?",
+            "respuesta": "Hospital El Salvador.",
+            "elementos_respuesta": [
+                "Hospital El Salvador"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-067",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 67,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué proyecto vial mejoró el acceso a los destinos turísticos costeros de La Libertad?",
+            "respuesta": "Carretera Camino a Surf City.",
+            "elementos_respuesta": [
+                "Carretera Camino a Surf City"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-068",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 68,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué plan contempla la construcción, equipamiento y modernización de centros de salud y clínicas comunitarias?",
+            "respuesta": "Plan Nacional de Salud.",
+            "elementos_respuesta": [
+                "Plan Nacional de Salud"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-069",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 69,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué unidades móviles de salud brindan atención en zonas rurales?",
+            "respuesta": "Unidades Médicas Móviles del Ministerio de Salud.",
+            "elementos_respuesta": [
+                "Unidades Médicas Móviles del Ministerio de Salud"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-070",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 70,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué servicio fue creado para brindar atención veterinaria gratuita y accesible a mascotas?",
+            "respuesta": "\"Chivo Pets\".",
+            "elementos_respuesta": [
+                "Chivo Pets"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-071",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 71,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cómo se denominan los espacios comunitarios diseñados para fomentar la educación, el arte y el deporte en zonas vulnerables?",
+            "respuesta": "CUBOS (Centros Urbanos de Bienestar y Oportunidades).",
+            "elementos_respuesta": [
+                "CUBOS (Centros Urbanos de Bienestar y Oportunidades)"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-072",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 72,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cuál es el nombre de la biblioteca de última generación inaugurada en San Salvador?",
+            "respuesta": "Biblioteca Nacional de El Salvador (BINAES).",
+            "elementos_respuesta": [
+                "Biblioteca Nacional de El Salvador (BINAES)"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-073",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 73,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué proyecto revitaliza el Centro Histórico de San Salvador?",
+            "respuesta": "Proyecto de Revitalización del Centro Histórico.",
+            "elementos_respuesta": [
+                "Proyecto de Revitalización del Centro Histórico"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-074",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 74,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué programa ha entregado computadoras portátiles a estudiantes y docentes como parte de la transformación digital educativa?",
+            "respuesta": "Programa Enlaces con la Educación.",
+            "elementos_respuesta": [
+                "Programa Enlaces con la Educación"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-075",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 75,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué edificio histórico del Centro fue restaurado para preservar su valor arquitectónico y cultural?",
+            "respuesta": "Palacio Nacional.",
+            "elementos_respuesta": [
+                "Palacio Nacional"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-076",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 76,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué museo, ubicado en el centro de San Salvador, fue modernizado como parte del plan de revitalización cultural?",
+            "respuesta": "Museo Nacional de Antropología.",
+            "elementos_respuesta": [
+                "Museo Nacional de Antropología"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-077",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 77,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué acción se implementó para reordenar a los vendedores informales del Centro Histórico?",
+            "respuesta": "Reubicación de vendedores informales.",
+            "elementos_respuesta": [
+                "Reubicación de vendedores informales"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-078",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 78,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué iglesia histórica del Centro fue restaurada y es actualmente uno de los principales puntos de interés turístico y religioso de San Salvador?",
+            "respuesta": "El Rosario.",
+            "elementos_respuesta": [
+                "El Rosario"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-079",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 79,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué inmueble patrimonial fue restaurado conservando su valor arquitectónico y se utiliza para actividades culturales y gubernamentales?",
+            "respuesta": "Teatro Nacional de San Salvador.",
+            "elementos_respuesta": [
+                "Teatro Nacional de San Salvador"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-080",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 80,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué mercado fue construido para reubicar a los vendedores informales del Centro Histórico?",
+            "respuesta": "Mercado Cuscatlán.",
+            "elementos_respuesta": [
+                "Mercado Cuscatlán"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-081",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 81,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué medida urbanística priorizó el uso peatonal y el turismo en el Centro Histórico?",
+            "respuesta": "Peatonalización de calles y creación de corredores culturales.",
+            "elementos_respuesta": [
+                "Peatonalización de calles y creación de corredores culturales"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-082",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 82,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué programa permitió la recuperación de espacios públicos previamente ocupados por ventas informales en el Centro Histórico?",
+            "respuesta": "Plan de Reordenamiento del Centro Histórico.",
+            "elementos_respuesta": [
+                "Plan de Reordenamiento del Centro Histórico"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-083",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 83,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué entidad de seguridad pública ha incrementado su presencia en el Centro Histórico para la tranquilidad de comerciantes y visitantes?",
+            "respuesta": "Policía Nacional Civil (PNC).",
+            "elementos_respuesta": [
+                "Policía Nacional Civil (PNC)"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-084",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 84,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué beneficio fiscal se ha otorgado a la diáspora salvadoreña para facilitar la importación de su menaje de casa y vehículos?",
+            "respuesta": "Exención de impuestos.",
+            "elementos_respuesta": [
+                "Exención de impuestos"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-085",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 85,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué tipo de actividades culturales se impulsan actualmente en el Centro Histórico como parte de su revitalización?",
+            "respuesta": "Conciertos, obras de teatro, exposiciones de arte y ferias gastronómicas.",
+            "elementos_respuesta": [
+                "Conciertos",
+                "Obras de teatro",
+                "Exposiciones de arte",
+                "Ferias gastronómicas"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-086",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 86,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cuáles son los beneficios que ha generado la revitalización del Centro Histórico para el turismo local e internacional?",
+            "respuesta": "Mayor seguridad, espacios renovados, reactivación económica y promoción del patrimonio.",
+            "elementos_respuesta": [
+                "Mayor seguridad",
+                "Espacios renovados",
+                "Reactivación económica",
+                "Promoción del patrimonio"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-087",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 87,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué instituciones lideran las obras de recuperación del patrimonio en el Centro Histórico de San Salvador?",
+            "respuesta": "Dirección de Obras Municipales (DOM) y Ministerio de Cultura.",
+            "elementos_respuesta": [
+                "Dirección de Obras Municipales (DOM)",
+                "Ministerio de Cultura"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-088",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 88,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cómo se denomina el programa gubernamental lanzado en 2025 que tiene como objetivo intervenir dos centros educativos diariamente?",
+            "respuesta": "Dos Escuelas por Día.",
+            "elementos_respuesta": [
+                "Dos Escuelas por Día"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-089",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 89,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué mejoras contempla el programa \"Dos Escuelas por Día\"?",
+            "respuesta": "Remodelación total de escuelas, incluyendo ventilación, energía solar, internet, accesibilidad, comedores, canchas, rampas, entre otros.",
+            "elementos_respuesta": [
+                "Remodelación total de escuelas, incluyendo ventilación, energía solar, internet, accesibilidad, comedores, canchas y rampas"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-090",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 90,
+            "numero_anterior": null,
+            "categoria": "Geografía",
+            "pregunta": "¿Qué área natural fue convertida en un parque nacional para el ecoturismo?",
+            "respuesta": "Parque de Aventuras y Naturaleza Walter Thilo Deininger.",
+            "elementos_respuesta": [
+                "Parque de Aventuras y Naturaleza Walter Thilo Deininger"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-091",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 91,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué beneficios tecnológicos ha recibido el sistema educativo salvadoreño desde el año 2023?",
+            "respuesta": "Entrega de tablets, Chromebooks, acceso a internet y formación digital para estudiantes y docentes.",
+            "elementos_respuesta": [
+                "Entrega de tablets y Chromebooks",
+                "Acceso a internet",
+                "Formación digital para estudiantes y docentes"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-092",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 92,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué tipo de formación está promoviendo el Gobierno mediante un programa piloto en 20 escuelas del departamento de La Libertad?",
+            "respuesta": "Enseñanza de inteligencia artificial, robótica, codificación y ciencia computacional.",
+            "elementos_respuesta": [
+                "Inteligencia artificial",
+                "Robótica",
+                "Codificación",
+                "Ciencia computacional"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-093",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 93,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cuál es el nombre del programa de becas lanzado en 2025 para apoyar a estudiantes destacados del sistema público?",
+            "respuesta": "Becas \"Roque Dalton\".",
+            "elementos_respuesta": [
+                "Becas \"Roque Dalton\""
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-094",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 94,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cuál es el principal objetivo de la plataforma Simple.sv?",
+            "respuesta": "Facilitar el acceso a servicios y trámites gubernamentales de forma rápida y sencilla.",
+            "elementos_respuesta": [
+                "Facilitar el acceso a servicios y trámites gubernamentales de forma rápida y sencilla"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-095",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 95,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué nombre recibe el proyecto vial inaugurado en San Miguel para mejorar la movilidad urbana?",
+            "respuesta": "Periférico Gerardo Barrios.",
+            "elementos_respuesta": [
+                "Periférico Gerardo Barrios"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-096",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 96,
+            "numero_anterior": null,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "¿Qué programa gubernamental promueve la formación de coros y orquestas para el desarrollo artístico de la juventud?",
+            "respuesta": "El Sistema de Coros y Orquestas Juveniles del Ministerio de Cultura.",
+            "elementos_respuesta": [
+                "El Sistema de Coros y Orquestas Juveniles del Ministerio de Cultura"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-097",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 97,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué proyecto vial conecta diversas playas del oriente del país con el objetivo de promover el turismo?",
+            "respuesta": "Surf City II.",
+            "elementos_respuesta": [
+                "Surf City II"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-098",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 98,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué programa gubernamental entrega paquetes agrícolas a los pequeños agricultores?",
+            "respuesta": "Paquetes Agrícolas.",
+            "elementos_respuesta": [
+                "Paquetes Agrícolas"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-099",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 99,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Qué características adicionales ofrece el proyecto Surf City II, además de la conectividad vial?",
+            "respuesta": "Iluminación moderna, ciclovía, paradas de bus y miradores turísticos.",
+            "elementos_respuesta": [
+                "Iluminación moderna",
+                "Ciclovía",
+                "Paradas de bus",
+                "Miradores turísticos"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-100",
+            "estado_edicion": "Nueva en Septiembre 2025",
+            "ediciones": [
+                "Septiembre 2025"
+            ],
+            "numero_2025": 100,
+            "numero_anterior": null,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Cuál es el objetivo principal de los proyectos de infraestructura vial impulsados por el Gobierno?",
+            "respuesta": "Mejorar la movilidad, impulsar el turismo y dinamizar la economía local.",
+            "elementos_respuesta": [
+                "Mejorar la movilidad",
+                "Impulsar el turismo",
+                "Dinamizar la economía local"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-101",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 2,
+            "categoria": "Política y Constitución",
+            "pregunta": "Ley fundamental en El Salvador:",
+            "respuesta": "Constitución de la República.",
+            "elementos_respuesta": [
+                "Constitución de la República"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-102",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 4,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Mencione tres grupos musicales de renombre en El Salvador:",
+            "respuesta": "Los Hermanos Flores, Orquesta San Vicente, Alfredo José y La Colección, Marito Rivera y su Grupo Bravo.",
+            "elementos_respuesta": [
+                "Los Hermanos Flores",
+                "Orquesta San Vicente",
+                "Alfredo José y La Colección",
+                "Marito Rivera y su Grupo Bravo"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-103",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 5,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Fiesta que se realiza en la Ciudad de San Miguel:",
+            "respuesta": "Carnaval de San Miguel, en noviembre.",
+            "elementos_respuesta": [
+                "Carnaval de San Miguel, en noviembre"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-104",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 6,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Fiesta que se realiza en la Ciudad de Santa Ana:",
+            "respuesta": "Fiestas Julias, en julio.",
+            "elementos_respuesta": [
+                "Fiestas Julias, en julio"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-105",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 9,
+            "categoria": "Política y Constitución",
+            "pregunta": "Mencione tres Organizaciones Internacionales de las cuales El Salvador es parte:",
+            "respuesta": "Banco Interamericano de Desarrollo (BID), Organización de los Estados Americanos (OEA), Organización Internacional para las Migraciones (OIM), Organización de las Naciones Unidas (ONU).",
+            "elementos_respuesta": [
+                "Banco Interamericano de Desarrollo (BID)",
+                "Organización de los Estados Americanos (OEA)",
+                "Organización Internacional para las Migraciones (OIM)",
+                "Organización de las Naciones Unidas (ONU)"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-106",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 10,
+            "categoria": "Política y Constitución",
+            "pregunta": "Razones por las que se pierde la calidad de salvadoreño por naturalización:",
+            "respuesta": "Por permanecer más de dos años en su país de origen sin ingresar a territorio salvadoreño; Por mandato de Sentencia Judicial; Por permanecer más de cinco años en otro país sin ingresar a territorio salvadoreño.",
+            "elementos_respuesta": [
+                "Por permanecer más de dos años en su país de origen sin ingresar a territorio salvadoreño",
+                "Por mandato de Sentencia Judicial",
+                "Por permanecer más de cinco años en otro país sin ingresar a territorio salvadoreño"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-107",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 15,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Estadio Municipal de San Miguel:",
+            "respuesta": "Estadio \"Juan Francisco Barraza\".",
+            "elementos_respuesta": [
+                "Estadio \"Juan Francisco Barraza\""
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-108",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 17,
+            "categoria": "Geografía",
+            "pregunta": "Mencione tres playas de El Salvador:",
+            "respuesta": "El Zonte, El Tunco, El Cuco, Los Cóbanos, Costa del Sol, El Sunzal.",
+            "elementos_respuesta": [
+                "El Zonte",
+                "El Tunco",
+                "El Cuco",
+                "Los Cóbanos",
+                "Costa del Sol",
+                "El Sunzal"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-109",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 21,
+            "categoria": "Geografía",
+            "pregunta": "Cabecera departamental del departamento de La Paz:",
+            "respuesta": "Zacatecoluca.",
+            "elementos_respuesta": [
+                "Zacatecoluca"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-110",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 22,
+            "categoria": "Geografía",
+            "pregunta": "Ciudad que se conoce como Ciudad Morena:",
+            "respuesta": "Santa Ana.",
+            "elementos_respuesta": [
+                "Santa Ana"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-111",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 27,
+            "categoria": "Política y Constitución",
+            "pregunta": "Cuerpos de Seguridad Pública y Defensa Nacional constitucionalmente respaldados en El Salvador:",
+            "respuesta": "PNC y Fuerza Armada.",
+            "elementos_respuesta": [
+                "PNC (Policía Nacional Civil)",
+                "Fuerza Armada"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-112",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 28,
+            "categoria": "Geografía",
+            "pregunta": "Cultivos que más predominan en El Salvador:",
+            "respuesta": "Café, Maíz, Caña de azúcar.",
+            "elementos_respuesta": [
+                "Café",
+                "Maíz",
+                "Caña de azúcar"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-113",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 29,
+            "categoria": "Geografía",
+            "pregunta": "¿Cuántos municipios hay en El Salvador?",
+            "respuesta": "44 municipios.",
+            "elementos_respuesta": [
+                "44"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-114",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 30,
+            "categoria": "Geografía",
+            "pregunta": "¿Cuántos distritos hay en El Salvador?",
+            "respuesta": "262 distritos.",
+            "elementos_respuesta": [
+                "262"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-115",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 31,
+            "categoria": "Historia",
+            "pregunta": "¿En qué año se firmaron los acuerdos de paz en El Salvador?",
+            "respuesta": "1992.",
+            "elementos_respuesta": [
+                "1992"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-116",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 37,
+            "categoria": "Política y Constitución",
+            "pregunta": "¿Tiene permitido una persona extranjera participar en la política interna de El Salvador?",
+            "respuesta": "No.",
+            "elementos_respuesta": [
+                "No"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-117",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 38,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Mencione tres fiestas patronales que se celebran en El Salvador:",
+            "respuesta": "Divino Salvador del Mundo, Fiestas Julias, Carnaval de San Miguel.",
+            "elementos_respuesta": [
+                "Divino Salvador del Mundo",
+                "Fiestas Julias",
+                "Carnaval de San Miguel"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-118",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 43,
+            "categoria": "Geografía",
+            "pregunta": "Fronteras terrestres autorizadas en El Salvador:",
+            "respuesta": "Las Chinamas, La Hachadura, Anguiatú, San Cristóbal, El Amatillo, El Poy, Perquín, Puente Integración.",
+            "elementos_respuesta": [
+                "Las Chinamas",
+                "La Hachadura",
+                "Anguiatú",
+                "San Cristóbal",
+                "El Amatillo",
+                "El Poy",
+                "Perquín",
+                "Puente Integración"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-119",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 44,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "Actual Alcalde Municipal de San Salvador:",
+            "respuesta": "Mario Edgardo Durán Gavidia.",
+            "elementos_respuesta": [
+                "Mario Edgardo Durán Gavidia"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-120",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 45,
+            "categoria": "Política y Constitución",
+            "pregunta": "¿Qué necesita hacer una persona extranjera para poder trabajar en El Salvador?",
+            "respuesta": "Solicitar Residencia Temporal con autorización para Trabajar.",
+            "elementos_respuesta": [
+                "Solicitar Residencia Temporal con autorización para Trabajar"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-121",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 46,
+            "categoria": "Política y Constitución",
+            "pregunta": "Obligaciones de una persona extranjera al ingresar al territorio salvadoreño:",
+            "respuesta": "Respetar a las autoridades y obedecer las leyes.",
+            "elementos_respuesta": [
+                "Respetar a las autoridades",
+                "Obedecer las leyes"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-122",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 47,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Mencione tres comidas típicas de El Salvador:",
+            "respuesta": "Pupusas, Tamales pisques/chipilín/de elote, Yuca frita o salcochada, Sopa de pata.",
+            "elementos_respuesta": [
+                "Pupusas",
+                "Tamales pisques/chipilín/de elote",
+                "Yuca frita o salcochada",
+                "Sopa de pata"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-123",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 48,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "Equipos de fútbol con historia y trayectoria deportiva en El Salvador:",
+            "respuesta": "Alianza F.C., C. D. FAS, C. D. Águila, C. D. Luis Ángel Firpo.",
+            "elementos_respuesta": [
+                "Alianza F.C.",
+                "C. D. FAS",
+                "C. D. Águila",
+                "C. D. Luis Ángel Firpo"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-124",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 49,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "¿Qué es el Jaripeo?",
+            "respuesta": "Es un deporte que consiste en montar a pelo potros o reses.",
+            "elementos_respuesta": [
+                "Es un deporte que consiste en montar a pelo potros o reses"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-125",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 56,
+            "categoria": "Geografía",
+            "pregunta": "Cabecera departamental del departamento de San Salvador:",
+            "respuesta": "San Salvador.",
+            "elementos_respuesta": [
+                "San Salvador"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-126",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 57,
+            "categoria": "Geografía",
+            "pregunta": "Cabecera departamental del departamento de Morazán:",
+            "respuesta": "San Francisco Gotera.",
+            "elementos_respuesta": [
+                "San Francisco Gotera"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-127",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 58,
+            "categoria": "Geografía",
+            "pregunta": "Cabecera departamental del departamento de La Libertad:",
+            "respuesta": "Santa Tecla.",
+            "elementos_respuesta": [
+                "Santa Tecla"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-128",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 59,
+            "categoria": "Geografía",
+            "pregunta": "Cabecera departamental del departamento de Cuscatlán:",
+            "respuesta": "Cojutepeque.",
+            "elementos_respuesta": [
+                "Cojutepeque"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-129",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 60,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "¿Cuál es el lugar más famoso por sus pupusas, en El Salvador?",
+            "respuesta": "Los Planes de Renderos.",
+            "elementos_respuesta": [
+                "Los Planes de Renderos"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-130",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 61,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "Oración a la Bandera Salvadoreña:",
+            "respuesta": "Dios te salve, Patria Sagrada, en tu seno hemos nacido y amado; eres el aire que respiramos, la tierra que nos sustenta, la familia que amamos, la libertad que nos defiende, la religión que nos consuela.nnTú tienes nuestros hogares queridos, fértiles campiñas, ríos majestuosos, soberbios volcanes, apacibles lagos, cielos de púrpura y oro. En tus campos ondulan doradas espigas, en tus talleres vibran los motores, chisporrotean los yunques, surgen las bellezas del arte.nnPatria, en tu lengua armoniosa pedimos a la Providencia que te ampare, que abra nuestra alma al resplandor del cielo, grabe en ella dulce afecto al Maestro y a la Escuela y nos infunda tu santo amor.nnPatria, tu historia, blasón de héroes y mártires, reseña virtudes y anhelos; tú reverencias el Acta que consagró la soberanía nacional y marcas la senda florida en que la Justicia y la Libertad nos llevan hacia Dios.nn¡Bandera de la Patria, símbolo sagrado de El Salvador, te saludan reverentes las nuevas generaciones! Para ti el sol vivificante de nuestras glorias, los himnos del patriotismo, los laureles de los héroes. Para ti el respeto de los pueblos y la corona de amor que hoy ceñimos a tus inmortales sienes.",
+            "elementos_respuesta": [
+                "Estrofa 1: Dios te salve, Patria Sagrada...",
+                "Estrofa 2: Tú tienes nuestros hogares queridos...",
+                "Estrofa 3: Patria, en tu lengua armoniosa...",
+                "Estrofa 4: Patria, tu historia, blasón de héroes y mártires...",
+                "Estrofa 5: ¡Bandera de la Patria, símbolo sagrado de El Salvador..."
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": true
+        },
+        {
+            "id": "NAT-131",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 62,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "¿Quién escribió la Oración a la Bandera de El Salvador?",
+            "respuesta": "David J. Guzmán.",
+            "elementos_respuesta": [
+                "David J. Guzmán"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-132",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 64,
+            "categoria": "Actualidad y Gobierno",
+            "pregunta": "¿Nombre del Director de la Dirección General de Migración y Extranjería (según guía anterior)?",
+            "respuesta": "Ricardo Ernesto Cucalón Guzmán.",
+            "elementos_respuesta": [
+                "Ricardo Ernesto Cucalón Guzmán"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-133",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 68,
+            "categoria": "Política y Constitución",
+            "pregunta": "Moneda de curso legal en El Salvador:",
+            "respuesta": "Colón salvadoreño, Dólar estadounidense y Bitcoin.",
+            "elementos_respuesta": [
+                "Colón salvadoreño",
+                "Dólar estadounidense",
+                "Bitcoin"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-134",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 69,
+            "categoria": "Historia",
+            "pregunta": "¿Cuándo fue la guerra de las 100 horas o guerra del Fútbol?",
+            "respuesta": "1969.",
+            "elementos_respuesta": [
+                "1969"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-135",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 70,
+            "categoria": "Historia",
+            "pregunta": "¿Cuándo fue la inauguración del Estadio Cuscatlán?",
+            "respuesta": "24 de julio de 1976.",
+            "elementos_respuesta": [
+                "24 de julio de 1976"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-136",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 71,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "¿Cuál fue el primer mundial de fútbol en que participó El Salvador?",
+            "respuesta": "México 1970.",
+            "elementos_respuesta": [
+                "México 1970"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-137",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 72,
+            "categoria": "Historia",
+            "pregunta": "Fecha en que asesinaron a Monseñor Óscar Arnulfo Romero:",
+            "respuesta": "24 de marzo de 1980.",
+            "elementos_respuesta": [
+                "24 de marzo de 1980"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-138",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 74,
+            "categoria": "Historia",
+            "pregunta": "Fecha de nacimiento del Poeta Alfredo Espino:",
+            "respuesta": "08 de enero de 1900.",
+            "elementos_respuesta": [
+                "08 de enero de 1900"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-139",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 75,
+            "categoria": "Historia",
+            "pregunta": "¿Cuándo fue la primera emisión de Radio en El Salvador?",
+            "respuesta": "01 de marzo de 1926.",
+            "elementos_respuesta": [
+                "01 de marzo de 1926"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-140",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 76,
+            "categoria": "Historia",
+            "pregunta": "¿Cuándo se inauguró el Teatro Nacional?",
+            "respuesta": "1917.",
+            "elementos_respuesta": [
+                "1917"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-141",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 77,
+            "categoria": "Historia",
+            "pregunta": "Fecha de fundación de la Universidad de El Salvador:",
+            "respuesta": "16 de febrero de 1841.",
+            "elementos_respuesta": [
+                "16 de febrero de 1841"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-142",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 78,
+            "categoria": "Símbolos Patrios",
+            "pregunta": "En la bandera nacional de El Salvador hay tres palabras debajo del triángulo. ¿Cuáles son y cuál es el orden correcto?",
+            "respuesta": "Dios Unión Libertad.",
+            "elementos_respuesta": [
+                "Dios Unión Libertad"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-143",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 79,
+            "categoria": "Geografía",
+            "pregunta": "¿Cuál es el lugar con mayor elevación sobre el nivel del mar en El Salvador?",
+            "respuesta": "Cerro El Pital.",
+            "elementos_respuesta": [
+                "Cerro El Pital"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-144",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 80,
+            "categoria": "Geografía",
+            "pregunta": "Volcán conocido como el Faro del Pacífico:",
+            "respuesta": "Volcán de Izalco.",
+            "elementos_respuesta": [
+                "Volcán de Izalco"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-145",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 81,
+            "categoria": "Geografía",
+            "pregunta": "¿Cuál es el lago más grande de El Salvador?",
+            "respuesta": "Lago Suchitlán.",
+            "elementos_respuesta": [
+                "Lago Suchitlán"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-146",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 87,
+            "categoria": "Política y Constitución",
+            "pregunta": "Fecha de la actual Constitución de El Salvador:",
+            "respuesta": "1983.",
+            "elementos_respuesta": [
+                "1983"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-147",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 88,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "¿Qué idioma hablaban nuestros antepasados?",
+            "respuesta": "Náhuat.",
+            "elementos_respuesta": [
+                "Náhuat"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-148",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 89,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "¿Mitos populares en la población salvadoreña?",
+            "respuesta": "El Cipitío, La Siguanaba, El Cadejo.",
+            "elementos_respuesta": [
+                "El Cipitío",
+                "La Siguanaba",
+                "El Cadejo"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-149",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 90,
+            "categoria": "Cultura y Tradiciones",
+            "pregunta": "¿Cuáles son los principales centros de producción de artesanías?",
+            "respuesta": "Nahuizalco, La Palma o Ilobasco.",
+            "elementos_respuesta": [
+                "Nahuizalco",
+                "La Palma",
+                "Ilobasco"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        },
+        {
+            "id": "NAT-150",
+            "estado_edicion": "Solo Edición Anterior",
+            "ediciones": [
+                "Anterior"
+            ],
+            "numero_2025": null,
+            "numero_anterior": 97,
+            "categoria": "Geografía",
+            "pregunta": "Es un lago artificial de El Salvador:",
+            "respuesta": "Lago de Suchitlán.",
+            "elementos_respuesta": [
+                "Lago de Suchitlán"
+            ],
+            "es_himno": false,
+            "es_oracion_bandera": false
+        }
+    ]
+}
