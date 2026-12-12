@@ -26,34 +26,37 @@ const loginSchema = z.object({
 function setAuthCookies(res: Response, payload: TokenPayload): string {
   const accessToken = signAccessToken(payload);
   const refreshToken = signRefreshToken(payload);
-  const isProd = process.env.COOKIE_SECURE === 'true';
   const domain = process.env.COOKIE_DOMAIN || undefined;
+  const isProd = process.env.NODE_ENV === 'production';
+  const sameSite = isProd ? 'none' : 'lax';
 
   res.cookie('access_token', accessToken, {
     httpOnly: true,
     secure: isProd,
-    sameSite: 'lax',
+    sameSite,
     domain,
     maxAge: 15 * 60 * 1000,
     path: '/',
   });
 
-    res.cookie('refresh_token', refreshToken, {
-      httpOnly: true,
-      secure: isProd,
-      sameSite: 'lax',
-      domain,
-      maxAge: 7 * 24 * 60 * 60 * 1000,
-      path: '/',
-    });
+  res.cookie('refresh_token', refreshToken, {
+    httpOnly: true,
+    secure: isProd,
+    sameSite,
+    domain,
+    maxAge: 7 * 24 * 60 * 60 * 1000,
+    path: '/',
+  });
 
     return accessToken;
 }
 
 function clearAuthCookies(res: Response) {
   const domain = process.env.COOKIE_DOMAIN || undefined;
-  res.clearCookie('access_token', { path: '/', domain, httpOnly: true, secure: false, sameSite: 'lax' });
-  res.clearCookie('refresh_token', { path: '/', domain, httpOnly: true, secure: false, sameSite: 'lax' });
+  const isProd = process.env.NODE_ENV === 'production';
+  const sameSite = isProd ? 'none' : 'lax';
+  res.clearCookie('access_token', { path: '/', domain, httpOnly: true, secure: isProd, sameSite });
+  res.clearCookie('refresh_token', { path: '/', domain, httpOnly: true, secure: isProd, sameSite });
 }
 
 router.post('/register', async (req: Request, res: Response) => {

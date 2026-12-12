@@ -1,9 +1,9 @@
-const API_BASE = import.meta.env.VITE_API_BASE ?? 'http://localhost:4000/api';
+const BASE_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:4000/api';
 
 let refreshInFlight: Promise<string | null> | null = null;
 
 async function request(path: string, options: RequestInit = {}): Promise<any> {
-  const url = `${API_BASE}${path}`;
+  const url = `${BASE_URL}${path}`;
   const headers: Record<string, string> = {
     'Content-Type': 'application/json',
     ...(options.headers as Record<string, string> | undefined),
@@ -39,7 +39,7 @@ async function attemptRefresh(): Promise<boolean> {
   if (refreshInFlight) return refreshInFlight.then((t) => t !== null);
   refreshInFlight = (async () => {
     try {
-      const res = await fetch(`${API_BASE}/auth/refresh`, {
+      const res = await fetch(`${BASE_URL}/auth/refresh`, {
         method: 'POST',
         credentials: 'include',
       });
@@ -53,4 +53,4 @@ async function attemptRefresh(): Promise<boolean> {
   return refreshInFlight.then((t) => t !== null);
 }
 
-export { request, API_BASE };
+export { request, BASE_URL };
