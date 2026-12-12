@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import {
   Volume2,
   PencilLine,
@@ -7,8 +7,10 @@ import {
   Award,
   RotateCcw,
   Mic,
+  Pause,
+  Play,
 } from 'lucide-react';
-import type { Intento, Pregunta } from '@/types';
+import type { Pregunta } from '@/types';
 import {
   buildOpcionMultiple,
   filterByEdicion,
@@ -17,12 +19,7 @@ import {
   shuffle,
   type OpcionMultiple,
 } from '@/data/banco';
-import type { ProgressData } from '@/storage';
-
-interface Props {
-  data: ProgressData;
-  setData: React.Dispatch<React.SetStateAction<ProgressData>>;
-}
+import { useProgress } from '@/hooks/useProgress';
 
 type Estado = 'fase1' | 'fase2' | 'resultado';
 
@@ -45,28 +42,32 @@ function setup(incluirAnteriores: boolean): {
   };
 }
 
-export default function Simulacro({ data, setData }: Props) {
+export default function Simulacro() {
+  const { guardarIntento, loading } = useProgress();
   const [estado, setEstado] = useState<Estado>('fase1');
   const [incluirAnteriores, setIncluirAnteriores] = useState(false);
   const [setup_, setSetup] = useState(() => setup(false));
 
-  // Fase 1
   const [verbalIdx, setVerbalIdx] = useState(0);
   const [fase1Result, setFase1Result] = useState<boolean[]>([]);
   const [himnoAbierto, setHimnoAbierto] = useState(false);
 
-  // Fase 2
   const [f2Idx, setF2Idx] = useState(0);
   const [respuestas, setRespuestas] = useState<Record<string, string>>({});
-  const [finalizado, setFinalizado] = useState<Intento | null>(
-    () => data.intentos[data.intentos.length - 1] ?? null
-  );
+  const [finalizado, setFinalizado] = useState<any>(null);
 
   const totalSegundos = reglas.duracion_minutos * 60;
   const [restante, setRestante] = useState(totalSegundos);
 
+  const [sinReloj, setSinReloj] = useState(false);
+  const [pausado, setPausado] = useState(false);
+  const cierreEjecutadoRef = useRef(false);
+
+  const relojActivo = !sinReloj && !pausado && restante > 0;
+
   useEffect(() => {
     if (estado !== 'fase1' && estado !== 'fase2') return;
+    if (!relojActivo) return;
     if (restante <= 0) {
       if (estado === 'fase2') {
         const f1v = reglas.fase_1_entrevista_verbal;
@@ -74,16 +75,17 @@ export default function Simulacro({ data, setData }: Props) {
           fase1Result.filter(Boolean).length * f1v.valor_pregunta_general +
           (himnoAbierto ? f1v.valor_himno_nacional : 0);
         const aciertos = setup_.fase2.filter((q) => respuestas[q.pregunta.id] === q.correcta).length;
-        mostrarResultado(aciertos, notaF1);
+        mostrarResultado(aciertos, notaF1, himnoAbierto, respuestas);
       } else {
-        terminarFase1();
+        terminarFase1(himnoAbierto);
       }
       return;
     }
     const t = setTimeout(() => setRestante((s) => s - 1), 1000);
     return () => clearTimeout(t);
-  }, [restante, estado]);
+  }, [restante, estado, sinReloj, pausado, himnoAbierto, respuestas]);
 
+  if (loading) return null;
 
   const reiniciar = (incl: boolean = incluirAnteriores) => {
     setSetup(setup(incl));
@@ -95,6 +97,9 @@ export default function Simulacro({ data, setData }: Props) {
     setRestante(totalSegundos);
     setFinalizado(null);
     setEstado('fase1');
+    setSinReloj(false);
+    setPausado(false);
+    cierreEjecutadoRef.current = false;
   };
 
   const sinProgreso =
@@ -106,23 +111,30 @@ export default function Simulacro({ data, setData }: Props) {
     if (sinProgreso) reiniciar(incl);
   };
 
-  const mostrarResultado = (aciertosF2: number, notaF1: number) => {
+  const mostrarResultado = async (
+    aciertosF2: number,
+    notaF1: number,
+    himnoAbiertoParam: boolean,
+    todas: Record<string, string>
+  ) => {
+    if (cierreEjecutadoRef.current) return;
+    cierreEjecutadoRef.current = true;
     const valorPreg = reglas.fase_2_cuestionario_escrito.valor_por_pregunta;
     const notaF2 = aciertosF2 * valorPreg;
     const notaFinal = Math.min(notaF1 + notaF2, 10);
     const f2 = setup_.fase2;
-    const intento: Intento = {
+    const intento = {
       id: `${Date.now()}`,
       fecha: new Date().toISOString(),
       edicion: setup_.edicion,
       fase1_generales: setup_.generales.map((p, i) => ({ id: p.id, correcta: fase1Result[i] ?? false })),
-      himno_valor: himnoAbierto ? reglas.fase_1_entrevista_verbal.valor_himno_nacional : 0,
+      himno_valor: himnoAbiertoParam ? reglas.fase_1_entrevista_verbal.valor_himno_nacional : 0,
       nota_fase1: notaF1,
       respuestas_fase2: f2.map((q) => ({
         id: q.pregunta.id,
-        elegida: respuestas[q.pregunta.id] ?? '—',
+        elegida: todas[q.pregunta.id] ?? '—',
         correcta: q.correcta,
-        acierta: respuestas[q.pregunta.id] === q.correcta,
+        acierta: todas[q.pregunta.id] === q.correcta,
       })),
       aciertos_fase2: aciertosF2,
       nota_fase2: notaF2,
@@ -130,52 +142,48 @@ export default function Simulacro({ data, setData }: Props) {
       aprobado: notaFinal >= reglas.nota_minima_aprobacion,
       tiempo_usado_seg: totalSegundos - restante,
     };
-    setData((prev) => {
-      const today = new Date().toISOString().slice(0, 10);
-      const daily = [...prev.daily];
-      const todayStat = daily.find((d) => d.date === today);
-      const respondidas = intento.respuestas_fase2.length + intento.fase1_generales.length;
-      const aciertos =
-        intento.respuestas_fase2.filter((r) => r.acierta).length +
-        intento.fase1_generales.filter((g) => g.correcta).length;
-      if (todayStat) {
-        todayStat.aciertos += aciertos;
-        todayStat.total += respondidas;
-      } else {
-        daily.push({ date: today, aciertos, total: respondidas });
-      }
-      return { ...prev, intentos: [...prev.intentos, intento], daily };
+
+    await guardarIntento({
+      edicion: setup_.edicion,
+      notaFinal,
+      aprobado: intento.aprobado,
+      tiempoUsadoSeg: intento.tiempo_usado_seg,
+      respuestas: intento.respuestas_fase2.map((r: any) => ({
+        preguntaId: r.id,
+        elegida: r.elegida,
+        correcta: r.correcta,
+        acierta: r.acierta,
+      })),
     });
+
     setFinalizado(intento);
     setEstado('resultado');
   };
 
-  const terminarFase1 = () => {
+  const terminarFase1 = (cantoHimno: boolean) => {
     const f1 = reglas.fase_1_entrevista_verbal;
     const aciertos = fase1Result.filter(Boolean).length;
-    const notaF1 = aciertos * f1.valor_pregunta_general + (himnoAbierto ? f1.valor_himno_nacional : 0);
+    const notaF1 = aciertos * f1.valor_pregunta_general + (cantoHimno ? f1.valor_himno_nacional : 0);
     if (notaF1 < f1.puntaje_minimo_aprobacion) {
-      // No pasa a fase 2; registra intento fallido en fase 1
-      mostrarResultado(0, notaF1);
+      mostrarResultado(0, notaF1, cantoHimno, respuestas);
     } else {
       setEstado('fase2');
-      setRestante(totalSegundos);
     }
   };
 
   const responderYAvanzar = (opcion: string) => {
     const q = setup_.fase2[f2Idx];
-    setRespuestas((prev) => ({ ...prev, [q.pregunta.id]: opcion }));
+    const todas = { ...respuestas, [q.pregunta.id]: opcion };
+    setRespuestas(todas);
     if (f2Idx < setup_.fase2.length - 1) {
       setF2Idx((i) => i + 1);
     } else {
-      const todas = { ...respuestas, [q.pregunta.id]: opcion };
       const aciertos = setup_.fase2.filter((q2) => todas[q2.pregunta.id] === q2.correcta).length;
       const f1 = reglas.fase_1_entrevista_verbal;
       const notaF1 =
         fase1Result.filter(Boolean).length * f1.valor_pregunta_general +
         (himnoAbierto ? f1.valor_himno_nacional : 0);
-      mostrarResultado(aciertos, notaF1);
+      mostrarResultado(aciertos, notaF1, himnoAbierto, todas);
     }
   };
 
@@ -194,12 +202,31 @@ export default function Simulacro({ data, setData }: Props) {
           </p>
         </div>
         {estado !== 'resultado' && (
-          <div className="bg-white border border-emerald-200 rounded-xl px-4 py-2 shadow-sm">
-            <p className="text-xs text-slate-400 font-medium">Tiempo restante</p>
-            <p className="text-xl font-bold text-emerald-700 tabular-nums">
-              {String(Math.floor(restante / 60)).padStart(2, '0')}:
-              {String(restante % 60).padStart(2, '0')}
-            </p>
+          <div className="bg-white border border-emerald-200 rounded-xl px-4 py-2 shadow-sm flex items-center gap-3 flex-wrap">
+            {!sinReloj && (
+              <>
+                <div>
+                  <p className="text-xs text-slate-400 font-medium">Tiempo restante</p>
+                  <p className="text-xl font-bold text-emerald-700 tabular-nums">
+                    {String(Math.floor(restante / 60)).padStart(2, '0')}:
+                    {String(restante % 60).padStart(2, '0')}
+                  </p>
+                </div>
+                <button
+                  onClick={() => setPausado((p) => !p)}
+                  className="p-1.5 rounded-lg hover:bg-emerald-50 text-slate-600 transition-colors"
+                  title={pausado ? 'Reanudar' : 'Pausar'}
+                >
+                  {pausado ? <Play className="w-4 h-4" /> : <Pause className="w-4 h-4" />}
+                </button>
+              </>
+            )}
+            <button
+              onClick={() => setSinReloj((s) => !s)}
+              className="text-xs font-medium px-2 py-1 rounded border border-emerald-200 text-emerald-700 hover:bg-emerald-50 transition-colors"
+            >
+              {sinReloj ? 'Con cronómetro' : 'Modo tranquilo'}
+            </button>
           </div>
         )}
       </div>
@@ -289,7 +316,7 @@ export default function Simulacro({ data, setData }: Props) {
                 <button
                   onClick={() => {
                     setHimnoAbierto(false);
-                    terminarFase1();
+                    terminarFase1(false);
                   }}
                   className="inline-flex items-center gap-2 bg-rose-100 text-rose-700 font-semibold px-5 py-2.5 rounded-xl hover:bg-rose-200 transition-colors"
                 >
@@ -298,7 +325,7 @@ export default function Simulacro({ data, setData }: Props) {
                 <button
                   onClick={() => {
                     setHimnoAbierto(true);
-                    terminarFase1();
+                    terminarFase1(true);
                   }}
                   className="inline-flex items-center gap-2 bg-emerald-600 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-emerald-700 transition-colors"
                 >
@@ -383,28 +410,13 @@ export default function Simulacro({ data, setData }: Props) {
                 <Mic className="w-4 h-4 text-emerald-600" /> Fase 1: Entrevista verbal
               </h3>
               <p className="text-sm text-slate-600">
-                {finalizado.fase1_generales.filter((g) => g.correcta).length} de{' '}
+                {finalizado.fase1_generales.filter((g: any) => g.correcta).length} de{' '}
                 {finalizado.fase1_generales.length} correctas · Himno:{' '}
                 {finalizado.himno_valor > 0 ? 'cantado' : 'no cantado'}
               </p>
               <p className="text-xl font-bold text-emerald-700 mt-2">
                 {finalizado.nota_fase1.toFixed(2)} pts
               </p>
-              <ul className="mt-3 space-y-1 text-xs text-slate-500">
-                {finalizado.fase1_generales.map((g, i) => {
-                  const p = preguntas.find((q) => q.id === g.id);
-                  return (
-                    <li key={i} className="flex items-start gap-1.5">
-                      {g.correcta ? (
-                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 mt-0.5 shrink-0" />
-                      ) : (
-                        <XCircle className="w-3.5 h-3.5 text-rose-400 mt-0.5 shrink-0" />
-                      )}
-                      <span>{p?.pregunta ?? g.id}</span>
-                    </li>
-                  );
-                })}
-              </ul>
             </div>
             <div className="bg-white rounded-2xl border border-emerald-100 p-5 shadow-sm">
               <h3 className="font-bold text-slate-800 flex items-center gap-2 mb-3">
@@ -422,7 +434,7 @@ export default function Simulacro({ data, setData }: Props) {
           <div className="bg-white rounded-2xl border border-emerald-100 p-6 shadow-sm">
             <h3 className="font-bold text-slate-800 mb-4">Revisión de la Fase 2</h3>
             <ul className="space-y-3">
-              {finalizado.respuestas_fase2.map((r, i) => {
+              {finalizado.respuestas_fase2.map((r: any, i: number) => {
                 const p = preguntas.find((q) => q.id === r.id);
                 return (
                   <li

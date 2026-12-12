@@ -11,6 +11,8 @@ dist
 dist-ssr
 *.local
 
+docs
+
 .vscode/*
 !.vscode/extensions.json
 .idea

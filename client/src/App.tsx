@@ -1,10 +1,13 @@
 import { useState } from 'react';
-import { LayoutDashboard, BookOpen, ClipboardList, History, Flag } from 'lucide-react';
+import { LayoutDashboard, BookOpen, ClipboardList, History, Flag, LogOut } from 'lucide-react';
+import { BrowserRouter, Routes, Route, Navigate, useNavigate, useLocation } from 'react-router-dom';
 import Dashboard from '@/views/Dashboard';
 import Flashcards from '@/views/Flashcards';
 import Simulacro from '@/views/Simulacro';
 import Historial from '@/views/Historial';
-import { useProgress } from '@/storage';
+import Login from '@/views/Login';
+import Register from '@/views/Register';
+import { useAuth } from '@/hooks/useAuth';
 
 type Tab = 'inicio' | 'estudio' | 'simulacro' | 'historial';
 
@@ -15,9 +18,24 @@ const TABS: { id: Tab; label: string; icon: React.ReactNode }[] = [
   { id: 'historial', label: 'Historial', icon: <History className="w-4 h-4" /> },
 ];
 
-export default function App() {
-  const [data, setData] = useProgress();
+function RequireAuth({ children }: { children: React.ReactNode }) {
+  const { user, loading } = useAuth();
+  if (loading) return null;
+  if (!user) return <Navigate to="/login" replace />;
+  return <>{children}</>;
+}
+
+function AppShell() {
+  const { user, logout } = useAuth();
   const [tab, setTab] = useState<Tab>('inicio');
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  const isActive = (tabId: Tab) => {
+    const path = location.pathname;
+    if (tabId === 'inicio') return path === '/' || path === '/inicio';
+    return path === `/${tabId}`;
+  };
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-emerald-50/70 via-white to-emerald-50/40">
@@ -34,13 +52,16 @@ export default function App() {
               <p className="text-xs text-slate-400 leading-tight">Preparación para el examen</p>
             </div>
           </div>
-          <nav className="flex items-center gap-1">
+          <div className="flex items-center gap-1">
             {TABS.map((t) => (
               <button
                 key={t.id}
-                onClick={() => setTab(t.id)}
+                onClick={() => {
+                  setTab(t.id);
+                  navigate(t.id === 'inicio' ? '/' : `/${t.id}`);
+                }}
                 className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
-                  tab === t.id
+                  isActive(t.id)
                     ? 'bg-emerald-600 text-white'
                     : 'text-slate-600 hover:bg-emerald-50 hover:text-emerald-700'
                 }`}
@@ -49,26 +70,45 @@ export default function App() {
                 <span className="hidden sm:inline">{t.label}</span>
               </button>
             ))}
-          </nav>
+            <button
+              onClick={async () => {
+                await logout();
+                navigate('/login');
+              }}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 transition-colors"
+            >
+              <LogOut className="w-4 h-4" />
+              <span className="hidden sm:inline">Salir</span>
+            </button>
+          </div>
         </div>
       </header>
 
       <main className="max-w-5xl mx-auto px-4 py-8">
-        {tab === 'inicio' && (
-          <Dashboard
-            data={data}
-            onStartFlashcards={() => setTab('estudio')}
-            onStartSimulacro={() => setTab('simulacro')}
-          />
-        )}
-        {tab === 'estudio' && <Flashcards data={data} setData={setData} />}
-        {tab === 'simulacro' && <Simulacro data={data} setData={setData} />}
-        {tab === 'historial' && <Historial data={data} />}
+        <Routes>
+          <Route path="/" element={<Dashboard />} />
+          <Route path="/inicio" element={<Dashboard />} />
+          <Route path="/estudio" element={<Flashcards />} />
+          <Route path="/simulacro" element={<Simulacro />} />
+          <Route path="/historial" element={<Historial />} />
+        </Routes>
       </main>
 
       <footer className="max-w-5xl mx-auto px-4 pb-8 text-center text-xs text-slate-400">
         Basado en la Guía de Conocimiento para la Naturalización · Edición Septiembre 2025 y Edición Anterior
       </footer>
     </div>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/login" element={<Login />} />
+        <Route path="/registro" element={<Register />} />
+        <Route path="/*" element={<RequireAuth><AppShell /></RequireAuth>} />
+      </Routes>
+    </BrowserRouter>
   );
 }

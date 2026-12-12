@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: naturesv-db
+    environment:
+      POSTGRES_USER: naturesv
+      POSTGRES_PASSWORD: naturesv_dev
+      POSTGRES_DB: naturesv
+    ports:
+      - "6000:5432"
+    volumes:
+      - naturesv_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U naturesv -d naturesv"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+volumes:
+  naturesv_data:
